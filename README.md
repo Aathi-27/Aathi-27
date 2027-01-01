@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Aathithya%20Arasu%20S&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=ML%20%2F%20RAG%20Engineer%20%E2%80%94%20Multimodal%20AI%20%7C%20Production%20RAG%20%7C%20Agentic%20Architectures&descAlignY=62&descSize=16" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Aathithya%20Arasu%20S&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Networking%20%7C%20AI%2FML%20%7C%20DevOps&descAlignY=62&descSize=16" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=ML+%2F+RAG+Engineer+%7C+AI+Systems+Builder;Multimodal+RAG+%2B+Computer+Vision+%2B+LLMs;Offline+Inference+on+Constrained+Hardware;Finalist+%40+Cognizant+Technoverse+2026" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=1050&lines=Networking+%7C+AI%2FML+%7C+DevOps;IT+Student+at+St.+Joseph%27s+College+of+Engineering%2C+2027;Open+Source+Contributor%3A+psf%2Fblack%2C+pytest%2C+Salt%2C+ClickHouse;Currently%3A+OpenCode%2726+%7C+Kubernetes+%7C+Jenkins+%7C+Prometheus" />
 </p>
 
 # Aathithya Arasu S
